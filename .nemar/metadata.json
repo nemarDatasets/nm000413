@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DRE-LZSH: SEEG benchmark dataset for drug-resistant epilepsy (ictal and interictal segments, 29 patients)",
-  "description": "A stereo-EEG (SEEG) benchmark dataset from 29 patients with drug-resistant epilepsy, containing ictal (seizure) and interictal segments recorded at 2000 Hz. It includes clinical information and channel-level epileptogenic-zone annotations, and is re-packaged in iEEG-BIDS from the authors' Zenodo release. Derivative HFO rate and 1/f spectral-fit results and the authors' code are also included.",
-  "methods_description": "SEEG segments (seizure segments typically 40-60 s, plus longer interictal segments) were recorded at 2000 Hz. The original MATLAB arrays were converted to BrainVision IEEE float32 (stored float64 values rounded to float32) with BIDS sidecars, with no filtering, resampling, re-referencing or channel removal. Channel types were inferred from channel names, and no electrode coordinates were available.",
+  "description": "Stereo-EEG (SEEG) recordings from 29 patients with drug-resistant epilepsy, comprising ictal (seizure) and interictal segments sampled at 2000 Hz. The dataset includes clinical information and channel-level epileptogenic-zone annotations, and serves as a benchmark for epileptogenic zone localization. It is a lossless iEEG-BIDS re-packaging of the authors' Zenodo release, with the authors' HFO and 1/f spectral result tables and code included as derivatives.",
+  "methods_description": "SEEG segments were exported from Nihon Kohden systems at 2000 Hz as MATLAB arrays, with seizure segments typically 40-60 s and longer interictal segments. They were re-packaged losslessly into BrainVision float32 files with BIDS sidecars, with no filtering, resampling, re-referencing or channel removal.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,14 +26,19 @@
       "term": "SEEG"
     },
     {
-      "term": "Drug Resistant Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069279"
+      "term": "drug-resistant epilepsy"
     },
     {
-      "term": "Seizures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012640"
+      "term": "seizure"
+    },
+    {
+      "term": "ictal"
+    },
+    {
+      "term": "interictal"
+    },
+    {
+      "term": "iEEG"
     },
     {
       "term": "epileptogenic zone"
@@ -43,12 +48,6 @@
     },
     {
       "term": "benchmark dataset"
-    },
-    {
-      "term": "ictal"
-    },
-    {
-      "term": "interictal"
     }
   ],
   "related_identifiers": [
@@ -88,11 +87,11 @@
     ".m",
     ".mat",
     ".md",
+    ".py",
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".xlsx",
-    ".yml"
+    ".xlsx"
   ],
-  "source_hash": "2160900e7b31da486281d3cfcea3ff8f91f2ba63833d3e75f38b4682714604dd"
+  "source_hash": "5cf56249594347ffae8925d66246074063472abcf5d91f4aaa76aae787b59830"
 }
